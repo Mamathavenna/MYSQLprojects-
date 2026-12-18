@@ -1,0 +1,25 @@
+amenity_id,description,name
+1,Charged per use,sea_view
+2,Included in the room rate,room_service
+3,Charged per use,rain_shower
+4,Available in selected rooms only,self_parking
+5,Seasonal; open May to September,valet_parking
+6,Included in the room rate,balcony
+7,Available on request at the front desk,work_desk
+8,Included in the room rate,in_room_safe
+9,Charged per use,smart_tv
+10,Seasonal; open May to September,outdoor_pool
+11,Seasonal; open May to September,free_wifi
+12,Charged per use,sauna
+13,Included in the room rate,blackout_curtains
+14,Included in the room rate,business_center
+15,Included in the room rate,airport_shuttle
+16,Included in the room rate,bathtub
+17,Available on request at the front desk,minibar
+18,Charged per use,ev_charging
+19,Charged per use,fitness_center
+20,Seasonal; open May to September,indoor_pool
+21,Available on request at the front desk,pet_friendly
+22,Included in the room rate,city_view
+23,Available in selected rooms only,spa
+24,Included in the room rate,coffee_maker

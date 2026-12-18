@@ -1,0 +1,17 @@
+service_id,description,price,service_name
+1,Book at the front desk,104.43,bike_rental
+2,Charged per use,69.45,early_checkin
+3,Charged per night,136.72,breakfast_buffet
+4,Charged per night,171.39,parking
+5,Charged per item,5.65,pet_fee
+6,Charged per item,36.73,babysitting
+7,Charged per item,25.46,laundry
+8,Book at the front desk,102.66,late_checkout
+9,Charged per night,18.80,gym_day_pass
+10,Subject to availability,77.40,airport_transfer
+11,Charged per use,80.92,dry_cleaning
+12,Book at the front desk,92.89,minibar
+13,Charged per item,7.10,tour_booking
+14,Charged per item,94.32,spa_massage
+15,Subject to availability,28.00,room_service
+16,Charged per use,170.87,extra_bed

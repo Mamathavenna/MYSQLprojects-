@@ -1,0 +1,11 @@
+inventory_id,item_name,quantity,supplier_id
+1,light bulbs,455,22
+2,bed sheets,771,31
+3,tea bags,182,23
+4,shampoo bottles,57,2
+5,shampoo bottles,183,1
+6,bath towels,379,16
+7,shampoo bottles,302,27
+8,bed sheets,765,25
+9,shampoo bottles,0,29
+10,pillowcases,52,9

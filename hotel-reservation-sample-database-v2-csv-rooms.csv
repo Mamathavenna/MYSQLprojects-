@@ -1,0 +1,11 @@
+room_id,floor,price_per_night,room_number,room_type_id,status
+1,12,456.97,RM-9446,5,available
+2,15,134.45,RM-8771,6,available
+3,10,230.53,RM-8820,8,available
+4,13,118.33,RM-3564,2,occupied
+5,7,635.36,RM-0425,1,out_of_service
+6,9,138.10,RM-8335,5,available
+7,14,445.91,RM-2531,3,available
+8,15,663.93,RM-5028,6,available
+9,11,84.34,RM-1097,1,available
+10,17,199.49,RM-3885,3,available

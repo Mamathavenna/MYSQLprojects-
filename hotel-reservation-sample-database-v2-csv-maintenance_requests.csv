@@ -1,0 +1,16 @@
+request_id,employee_id,issue_description,request_date,room_id,status
+1,7,Safe will not open,2022-12-21 23:30:49,10,closed
+2,9,Light bulb out,2023-09-05 18:42:22,2,closed
+3,6,Light bulb out,2023-11-02 17:52:37,2,resolved
+4,1,Shower drain blocked,2024-10-20 17:54:32,3,closed
+5,10,Safe will not open,2025-04-12 18:08:48,7,closed
+6,3,Door lock battery low,2022-08-05 18:18:23,8,closed
+7,5,Light bulb out,2021-08-01 22:50:32,8,closed
+8,1,TV remote not working,2022-07-07 09:21:53,1,closed
+9,2,Toilet keeps running,2021-05-15 03:23:58,1,resolved
+10,1,Minibar fridge warm,2022-01-28 11:25:02,1,closed
+11,1,Light bulb out,2023-07-29 04:11:17,7,closed
+12,2,Window will not close,2025-08-07 10:55:23,1,closed
+13,10,Window will not close,2022-05-16 16:48:51,9,closed
+14,1,Light bulb out,2025-01-30 20:48:11,2,resolved
+15,4,Air conditioning not cooling,2025-02-16 02:24:52,6,resolved
